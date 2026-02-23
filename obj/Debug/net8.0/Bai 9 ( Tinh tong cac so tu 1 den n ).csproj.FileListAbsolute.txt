@@ -1,0 +1,14 @@
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\bin\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).exe
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\bin\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).deps.json
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\bin\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).runtimeconfig.json
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\bin\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).dll
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\bin\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).pdb
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).GeneratedMSBuildEditorConfig.editorconfig
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).AssemblyInfoInputs.cache
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).AssemblyInfo.cs
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).csproj.CoreCompileInputs.cache
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).dll
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\refint\Bai 9 ( Tinh tong cac so tu 1 den n ).dll
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).pdb
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\Bai 9 ( Tinh tong cac so tu 1 den n ).genruntimeconfig.cache
+D:\Code Visual Studio Code\Bai 9 ( Tinh tong cac so tu 1 den n )\obj\Debug\net8.0\ref\Bai 9 ( Tinh tong cac so tu 1 den n ).dll
